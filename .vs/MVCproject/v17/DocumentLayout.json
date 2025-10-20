@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Assigment_Track_.Net6\\MVCproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.pl\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB40F23-7E9A-49F1-BE9F-C45E034592BE}|Demo.DAL\\Demo.DAL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.dal\\data\\configurations\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB40F23-7E9A-49F1-BE9F-C45E034592BE}|Demo.DAL\\Demo.DAL.csproj|solutionrelative:demo.dal\\data\\configurations\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB40F23-7E9A-49F1-BE9F-C45E034592BE}|Demo.DAL\\Demo.DAL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.dal\\models\\application_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB40F23-7E9A-49F1-BE9F-C45E034592BE}|Demo.DAL\\Demo.DAL.csproj|solutionrelative:demo.dal\\models\\application_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.pl\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.pl\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.pl\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.pl\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.pl\\helpers\\decomentsettingcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\helpers\\decomentsettingcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF677D7-57EC-4DEA-8388-712C93343BBE}|Demo.BLL\\Demo.BLL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.bll\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF677D7-57EC-4DEA-8388-712C93343BBE}|Demo.BLL\\Demo.BLL.csproj|solutionrelative:demo.bll\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|d:\\.assigment_track_.net6\\mvcproject\\demo.pl\\models\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847FB6A1-1F50-47DE-AC4A-6BEF0CC342B7}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\models\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Startup.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Startup.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Startup.cs",
+              "RelativeToolTip": "Demo.PL\\Startup.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-18T00:24:37.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Program.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Program.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Program.cs",
+              "RelativeToolTip": "Demo.PL\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-18T00:24:03.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppLication_User.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.DAL\\Models\\AppLication_User.cs",
+              "RelativeDocumentMoniker": "Demo.DAL\\Models\\AppLication_User.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.DAL\\Models\\AppLication_User.cs",
+              "RelativeToolTip": "Demo.DAL\\Models\\AppLication_User.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAkAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-17T23:54:59.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.DAL\\Data\\Configurations\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Demo.DAL\\Data\\Configurations\\AppDbContext.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.DAL\\Data\\Configurations\\AppDbContext.cs",
+              "RelativeToolTip": "Demo.DAL\\Data\\Configurations\\AppDbContext.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-17T23:51:19.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Demo.PL\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAAEYAAAAAAAAAAAAkwFoAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-26T02:20:56.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Models\\RegisterViewModel.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "Demo.PL\\Models\\RegisterViewModel.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABUAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-22T12:32:02.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Demo.PL\\Controllers\\EmployeeController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIAwwFEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-22T12:30:34.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DecomentSettingcs.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\helpers\\DecomentSettingcs.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\helpers\\DecomentSettingcs.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\helpers\\DecomentSettingcs.cs",
+              "RelativeToolTip": "Demo.PL\\helpers\\DecomentSettingcs.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAuwAgAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-22T12:30:34.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.BLL\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Demo.BLL\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.BLL\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "Demo.BLL\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-22T12:30:35.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeViewModel.cs",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Models\\EmployeeViewModel.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Models\\EmployeeViewModel.cs",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Models\\EmployeeViewModel.cs",
+              "RelativeToolTip": "Demo.PL\\Models\\EmployeeViewModel.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAADwvwAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-22T12:30:35.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\appsettings.json",
+              "RelativeDocumentMoniker": "Demo.PL\\appsettings.json",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\appsettings.json",
+              "RelativeToolTip": "Demo.PL\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-03-25T03:42:36.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Demo.PL\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\.Assigment_Track_.Net6\\MVCproject\\Demo.PL\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Demo.PL\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-03-25T03:42:56.108Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

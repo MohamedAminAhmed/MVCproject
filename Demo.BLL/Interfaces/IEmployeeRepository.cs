@@ -1,0 +1,26 @@
+﻿using Demo.DAL.Models;
+using System;
+using System.Collections.Generic;
+using System.Diagnostics.Contracts;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Demo.BLL.Interfaces
+{
+   public interface IEmployeeRepository:IGenericRepository<Employee>
+    {
+       IQueryable<Employee> GetEmployeesByAddress(string address);
+        IQueryable<Employee> GetEmployeesByName(string SearchValue);
+
+        #region  Design  Generic
+
+        //IEnumerable<Employee> GetAll();
+        //Employee GetById(int id);
+        //int Add(Employee employee);
+        //int Update(Employee employee);
+        //int Delete(Employee employee); 
+        #endregion
+
+    }
+}
